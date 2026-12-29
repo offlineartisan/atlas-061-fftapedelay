@@ -1,10 +1,16 @@
 # atlas-061-fftapedelay
 
-Lightweight tape delay plugin
+**Oxide echo** · Crossfade moving heads for tape-style echo.
+
+![Atlas 061 Oxide echo CLAP editor with Drive, Wow, Regen and Blend controls](docs/screenshot.png)
+
+[More in Delay and echo](https://github.com/offlineartisan/gedk-atlas#delay-and-echo) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [ffAudio/ffTapeDelay](https://github.com/ffAudio/ffTapeDelay) (BSD-3-Clause) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Lightweight tape delay plugin
 
 ## Download (Linux & macOS CLAP)
 
